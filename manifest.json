@@ -1,0 +1,13 @@
+{
+  "name": "红果短剧 HGhubX 插件",
+  "description": "红果短剧 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放。由 idj .idjplugin 移植为 HPP 1.0。",
+  "plugins": [
+    {
+      "id": "hghub.hongguo",
+      "name": "红果短剧",
+      "version": "1.0.1",
+      "description": "红果短剧：榜单、搜索、详情与多画质播放（含 CENC 解密密钥解析）。",
+      "url": "plugins/hongguo.js"
+    }
+  ]
+}
